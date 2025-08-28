@@ -45,13 +45,11 @@ It was loaded into **PostgreSQL** for SQL queries and analysis, and then connect
 
 ## 6️⃣ Screenshots / Demos  
 
-### Dashboard Page 1  
-(screenshots/dashboard_page1.png)  
-<img width="1199" height="674" alt="Pizza_Dashboard1" src="https://github.com/user-attachments/assets/4fb59401-ef6f-48f3-8f31-c437f0dd0f21" />
+### Dashboard Page 1    
+<img width="1190" height="654" alt="Pizza_Dashboard1" src="https://github.com/user-attachments/assets/883ffd37-234f-4399-9240-f7d459d744a4" />
 
 ### Dashboard Page 2 
-(screenshots/dashboard_page2.png)  
-<img width="1194" height="660" alt="Pizza_Dashboard2" src="https://github.com/user-attachments/assets/71e6d1d9-b1b8-46e8-b352-a39a7df4719c" />
+<img width="1183" height="642" alt="Pizza_Dashboard2" src="https://github.com/user-attachments/assets/fd9b4d81-be27-45f0-b7ff-dab4dc121497" />
 
 ---
 
